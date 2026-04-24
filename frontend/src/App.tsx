@@ -7,6 +7,7 @@ import MetricCard from './components/MetricCard';
 import AlertItem from './components/AlertItem';
 import ServiceHexGrid from './components/ServiceHexGrid';
 import NotificationModal from './components/NotificationModal';
+import FooterStandard from './components/mvpblocks/footer-standard';
 import { Terminal, Shield } from 'lucide-react';
 
 function App() {
@@ -109,6 +110,7 @@ function App() {
         serviceName={serviceResult ? 'Intelligence Report' : null}
         onClose={closeModals}
       />
+      <FooterStandard />
     </div>
   );
 }
